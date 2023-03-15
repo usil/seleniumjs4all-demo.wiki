@@ -1,13 +1,6 @@
 
 # Google - result page - A simple search should show results
 
-<style>
-    table, th, td {
-        border: 1px solid black;
-        border-collapse: collapse;
-    }
-</style>
-
 <table>
     <tr> 
         <th>System</th>
