@@ -25,9 +25,11 @@ This test validates if exist column name and column value in wikipedia
 ```
 
 ## Expected Result
+
 ```text
-Column name and value.
+Validate existence of column and value
 ```
+
 ## Inputs
 
 <table>
@@ -45,19 +47,19 @@ Column name and value.
     </tr>
     <tr> 
         <td>wordSearch</td>
-        <td></td>
+        <td>word to search for in wikipedia</td>
         <td>Universidad San Ignacio de Loyola</td>
         <td>Universidad San Ignacio de Loyola</td>
     </tr>
     <tr> 
         <td>columnName</td>
-        <td></td>
+        <td>column name to search in wikipedia summary table</td>
         <td>Presidente</td>
         <td>Presidente</td>
     </tr>
     <tr> 
         <td>columnValue</td>
-        <td></td>
+        <td>column value to search in wikipedia summary table</td>
         <td>Raúl Diez Canseco Terry</td>
         <td>Raúl Diez Canseco Terry</td>
     </tr>
@@ -88,12 +90,7 @@ Column name and value.
     </tr>
     <tr> 
         <td>4</td>
-        <td></td>
-        <td></td>
-    </tr>
-    <tr> 
-        <td>5</td>
-        <td></td>
+        <td>Find the summary table and ***compare*** the column and its result with the inputs sent "columnName", "columnValue"</td>
         <td></td>
     </tr>
 </table>
