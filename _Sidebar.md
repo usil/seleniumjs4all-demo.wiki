@@ -18,3 +18,6 @@
 
 - [[Advanced options should exist|Advanced_options_should_exist]]
 - [[Menu button should exist image|Menu_button_should_exist_image]]
+
+### Wikipedia
+- [[Search keyword in wikipedia summary table and validate content|Search_keyword_in_wikipedia_summary_table_and_validate_content]]
