@@ -81,7 +81,8 @@ Validate existence of column and value
     <tr> 
         <td>2</td>
         <td>Search for the word "San Ignacio de Loyola University"</td>
-        <td></td>
+        <td> 
+        </td>
     </tr>
      <tr> 
         <td>3</td>
@@ -106,6 +107,6 @@ Validate existence of column and value
     <tr> 
         <td>Diego Ramos</td>
         <td></td>
-        <td>15/03/2023</td>
+        <td>23/03/2023</td>
     </tr>
 </table>
