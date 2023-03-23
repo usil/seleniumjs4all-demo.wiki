@@ -78,11 +78,21 @@ Column name and value.
     </tr>
     <tr> 
         <td>2</td>
-        <td></td>
+        <td>Search for the word "San Ignacio de Loyola University"</td>
         <td></td>
     </tr>
      <tr> 
         <td>3</td>
+        <td>Click on the first result</td>
+        <td></td>
+    </tr>
+    <tr> 
+        <td>4</td>
+        <td></td>
+        <td></td>
+    </tr>
+    <tr> 
+        <td>5</td>
         <td></td>
         <td></td>
     </tr>
